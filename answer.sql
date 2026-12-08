@@ -1,0 +1,33 @@
+-- WEEK 8 ASSIGNMENT
+-- MYSQL DATABASE BACKUP AND RESTORE
+
+-- QUESTION 1: Back up the sales database
+-- Command tested in Windows Command Prompt:
+-- mysqldump -u root -p -B sales > sales_backup.sql
+--
+-- Explanation:
+-- mysqldump is used to create a database backup.
+-- The -u root option specifies the MySQL root user.
+-- The -p option prompts for the user's password.
+-- The -B option includes database creation information.
+-- The output is saved as sales_backup.sql.
+--
+-- Importance of regular backups:
+-- Backups protect data against accidental deletion,
+-- system failures and database corruption.
+-- They also make recovery easier.
+
+
+-- QUESTION 2: Back up all databases
+-- Command tested in Windows Command Prompt:
+-- mysqldump -u root -p -A > all_databases_backup.sql
+--
+-- Explanation:
+-- The -A option means all databases.
+-- This command creates a backup of every database
+-- on the MySQL server.
+--
+-- Importance before migration:
+-- A complete backup protects databases before moving
+-- them to another server. It allows data to be restored
+-- if something goes wrong during migration.
